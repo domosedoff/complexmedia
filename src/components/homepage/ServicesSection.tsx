@@ -23,7 +23,7 @@ const ServicesSection: React.FC<ServicesSectionProps> = ({ services }) => {
     "inline-block text-sm font-medium py-2 px-5 rounded border transition-all duration-200 ease-in-out transform";
 
   return (
-    <section id="services" className="container mx-auto px-4 py-20 md:py-28">
+    <section id="services" className="container mx-auto px-4 pt-8 pb-20 md:py-28">
       <h2 className="text-3xl md:text-4xl font-bold text-center text-text-light mb-12 md:mb-16">
         Наши Услуги
       </h2>

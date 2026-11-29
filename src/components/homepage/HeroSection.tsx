@@ -11,7 +11,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
   personalTelegramLink,
 }) => {
   return (
-    <section className="h-auto min-h-[500px] py-12 sm:h-[calc(100vh-80px)] sm:min-h-[600px] sm:py-0 flex items-center justify-center text-center overflow-hidden px-4 bg-secondary-dark/70 backdrop-blur-sm">
+    <section className="h-auto py-6 sm:h-[calc(100vh-80px)] sm:min-h-[600px] sm:py-0 flex items-center justify-center text-center overflow-hidden px-4 bg-secondary-dark/70 backdrop-blur-sm">
       <div className="container mx-auto z-10">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-text-light mb-4 leading-tight">
           Внедрение ИИ в бизнес и{" "}
