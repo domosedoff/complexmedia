@@ -248,9 +248,7 @@ export default function Home() {
         personalTelegramLink={personalTelegramLink}
       />
 
-      <AnimatedSectionWrapper amount={0.2}>
-        <ServicesSection services={services} />
-      </AnimatedSectionWrapper>
+      <ServicesSection services={services} />
 
       <AnimatedSectionWrapper amount={0.15}>
         <CasesSection />

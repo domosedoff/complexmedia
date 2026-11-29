@@ -19,15 +19,9 @@
 }
 
 body {
-  /* Используем var() для доступа к CSS переменным */
-  background-image: var(--image-global-bg); /* Прямой доступ к переменной */
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-
-  /* Базовый цвет фона на случай, если картинка не загрузится */
-  background-color: var(--color-primary-dark); /* Прямой доступ к переменной */
+  position: relative;
+  isolation: isolate;
+  background-color: var(--color-primary-dark);
 
   /* Базовый цвет текста и шрифт */
   color: var(--color-text-light); /* Прямой доступ к переменной */
@@ -35,6 +29,15 @@ body {
 
   /* Важно: Убедитесь, что контент не "прилипает" к краям */
   /* Это обычно делается через padding/margin в layout или на страницах */
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--image-global-bg) center / cover no-repeat;
+  pointer-events: none;
 }
 
 /* Дополнительные глобальные стили */
