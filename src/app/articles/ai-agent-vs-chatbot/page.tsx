@@ -9,6 +9,10 @@ import {
 } from "lucide-react";
 import PageWrapper from "@/components/PageWrapper";
 import { createPageMetadata } from "@/seo";
+import { ArticleCover } from "@/components/ArticleCover";
+import { articleCovers, articlesUpdated } from "@/articleAssets";
+
+const cover = articleCovers["ai-agent-vs-chatbot"];
 
 export const metadata = createPageMetadata({
   title: "ИИ-агент или ИИ-чат-бот: что выбрать бизнесу",
@@ -16,6 +20,7 @@ export const metadata = createPageMetadata({
     "Чем ИИ-агент отличается от ИИ-чат-бота, для каких задач подходит каждый формат, когда их объединять и как выбрать безопасный пилот для компании.",
   path: "/articles/ai-agent-vs-chatbot",
   type: "article",
+  image: cover,
 });
 
 const differences = [
@@ -74,7 +79,8 @@ export default function AiAgentVsChatbotArticle() {
         description:
           "Сравнение ИИ-агента и ИИ-чат-бота по задачам, самостоятельности, интеграциям, рискам и сценарию пилота.",
         datePublished: "2026-07-30",
-        dateModified: "2026-07-30",
+        dateModified: articlesUpdated,
+        image: [`https://complexmedia.ru${cover.src}`],
         inLanguage: "ru-RU",
         mainEntityOfPage:
           "https://complexmedia.ru/articles/ai-agent-vs-chatbot",
@@ -133,6 +139,8 @@ export default function AiAgentVsChatbotArticle() {
       <PageWrapper title="ИИ-агент или ИИ-чат-бот: что выбрать для задач компании">
         <article className="mx-auto max-w-5xl space-y-12 rounded-3xl bg-primary-dark/95 p-4 md:space-y-16 md:p-8">
           <header className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7 shadow-lg md:p-10">
+            <p className="mb-4 text-sm text-text-muted">Обновлено <time dateTime={articlesUpdated}>20 декабря 2026</time></p>
+            <div className="mb-6"><ArticleCover image={cover} /></div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-[--color-accent-red]">
               Сравнение решений
             </p>

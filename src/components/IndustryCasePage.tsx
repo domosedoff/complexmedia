@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { harnessTechCardPath } from "@/articleAssets";
 import ScreenshotZoom from "@/components/ScreenshotZoom";
 import PageWrapper from "@/components/PageWrapper";
 import type { getIndustryCase } from "@/industryCases";
@@ -83,6 +84,13 @@ export default function IndustryCasePage({
         <section>
           <h2 className="mb-3 text-2xl font-bold text-text-light">Что делает ИИ-агент</h2>
           <p className="leading-relaxed text-text-muted">{item.agent}</p>
+          {item.slug === "trailer-manufacturing" && (
+            <p className="mt-3">
+              <Link href={harnessTechCardPath} className="font-semibold text-text-light underline underline-offset-4">
+                Разбор: как ИИ-агент отвечает по техкарте ТР-20
+              </Link>
+            </p>
+          )}
         </section>
         <section>
           <h2 className="mb-3 text-2xl font-bold text-text-light">{"faq" in item || item.slug === "trailer-manufacturing" ? "Какие показатели отслеживать" : "Что измерять на пилоте"}</h2>

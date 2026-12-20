@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { harnessTechCardPath } from "@/articleAssets";
 import type { Metadata } from "next";
 import Image from "next/image";
 import ScreenshotZoom from "@/components/ScreenshotZoom";
@@ -340,7 +341,7 @@ export default function AiPlatformPage() {
           <section aria-labelledby="knowledge-answer" className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7 md:p-10">
             <h2 id="knowledge-answer" className="text-2xl font-bold md:text-3xl">Как ИИ отвечает по базе знаний компании</h2>
             <p className="mt-4 max-w-3xl leading-relaxed text-text-muted">
-              В <Link href="/cases/trailer-manufacturing" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">демонстрационном примере завода прицепов</Link> агент прочитал техкарту ТР-20 и рассчитал потребность: на четыре прицепа нужно 12 осевых модулей. Он сослался на техкарту и отдельно указал, что складские остатки не подтверждены. Потребность по регламенту и доступность на складе — разные данные.
+              В <Link href="/cases/trailer-manufacturing" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">демонстрационном примере завода прицепов</Link> агент прочитал техкарту ТР-20 и рассчитал потребность: на четыре прицепа нужно 12 осевых модулей. Он сослался на техкарту и отдельно указал, что складские остатки не подтверждены. Потребность по регламенту и доступность на складе — разные данные. <Link href={harnessTechCardPath} className="font-semibold text-text-light underline underline-offset-4">Посмотреть вопрос, исходную норму и ответ агента</Link>.
             </p>
             <p className="mt-4 max-w-3xl leading-relaxed text-text-muted">
               Если инструкции и каталоги пока разрознены, начните с <Link href="/solutions/corporate-knowledge-base" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">создания корпоративной базы знаний</Link>: определите действующие версии и права доступа, затем подключите первый сценарий.

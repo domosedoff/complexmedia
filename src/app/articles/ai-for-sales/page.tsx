@@ -10,6 +10,10 @@ import {
 import PageWrapper from "@/components/PageWrapper";
 import { CommercialSeoLinks } from "@/components/CommercialSeoLinks";
 import { createPageMetadata } from "@/seo";
+import { ArticleCover } from "@/components/ArticleCover";
+import { articleCovers, articlesUpdated } from "@/articleAssets";
+
+const cover = articleCovers["ai-for-sales"];
 
 export const metadata = createPageMetadata({
   title: "ИИ для отдела продаж: лиды, CRM и контроль сделок",
@@ -17,6 +21,7 @@ export const metadata = createPageMetadata({
     "Как внедрить ИИ в отдел продаж: квалификация лидов, подготовка КП, заполнение CRM, контроль следующих шагов и измеримые KPI пилота.",
   path: "/articles/ai-for-sales",
   type: "article",
+  image: cover,
 });
 
 const tasks = [
@@ -102,7 +107,8 @@ export default function AiForSalesArticle() {
         description:
           "Практическое руководство по внедрению ИИ в продажи: сценарии, интеграции, этапы пилота и показатели результата.",
         datePublished: "2026-07-30",
-        dateModified: "2026-07-30",
+        dateModified: articlesUpdated,
+        image: [`https://complexmedia.ru${cover.src}`],
         inLanguage: "ru-RU",
         mainEntityOfPage: "https://complexmedia.ru/articles/ai-for-sales",
         author: {
@@ -160,6 +166,8 @@ export default function AiForSalesArticle() {
       <PageWrapper title="ИИ для отдела продаж: квалификация лидов, CRM и контроль сделок">
         <article className="mx-auto max-w-5xl space-y-12 rounded-3xl bg-primary-dark/95 p-4 md:space-y-16 md:p-8">
           <header className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7 shadow-lg md:p-10">
+            <p className="mb-4 text-sm text-text-muted">Обновлено <time dateTime={articlesUpdated}>20 декабря 2026</time></p>
+            <div className="mb-6"><ArticleCover image={cover} /></div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-[--color-accent-red]">
               Практическое руководство
             </p>

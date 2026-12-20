@@ -2,13 +2,14 @@
 import { MetadataRoute } from "next";
 import { industryCases } from "@/industryCases";
 import { businessCases } from "@/businessCases";
+import { articlesUpdated, harnessTechCardPath } from "@/articleAssets";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://complexmedia.ru";
   const lastModified = new Date("2026-08-11");
   const seoLastModified = new Date("2026-09-22");
 
-  const articleLinksModified = new Date("2026-12-20");
+  const articleLinksModified = new Date(articlesUpdated);
 
   const landingModified = new Date("2026-12-20");
   const updatedSolutions = new Set(["corporate-knowledge-base", "ai-implementation"]);
@@ -138,6 +139,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/articles/ai-agent-vs-chatbot`,
+      lastModified: articleLinksModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}${harnessTechCardPath}`,
       lastModified: articleLinksModified,
       changeFrequency: "monthly",
       priority: 0.8,

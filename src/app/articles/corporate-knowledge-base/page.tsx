@@ -10,6 +10,10 @@ import {
 import PageWrapper from "@/components/PageWrapper";
 import { CommercialSeoLinks } from "@/components/CommercialSeoLinks";
 import { createPageMetadata } from "@/seo";
+import { ArticleCover } from "@/components/ArticleCover";
+import { articleCovers, articlesUpdated, harnessTechCardPath } from "@/articleAssets";
+
+const cover = articleCovers["corporate-knowledge-base"];
 
 export const metadata = createPageMetadata({
   title: "Корпоративная база знаний: документы и ИИ-поиск",
@@ -17,6 +21,7 @@ export const metadata = createPageMetadata({
     "Как создать корпоративную базу знаний: собрать документы, убрать дубли, настроить версии и доступ, подключить ИИ-поиск со ссылками на источники.",
   path: "/articles/corporate-knowledge-base",
   type: "article",
+  image: cover,
 });
 
 const preparation = [
@@ -103,7 +108,8 @@ export default function CorporateKnowledgeBaseArticle() {
         description:
           "Практическое руководство по подготовке документов, структуре, правам доступа, версиям и запуску ИИ-поиска.",
         datePublished: "2026-07-30",
-        dateModified: "2026-07-30",
+        dateModified: articlesUpdated,
+        image: [`https://complexmedia.ru${cover.src}`],
         inLanguage: "ru-RU",
         mainEntityOfPage:
           "https://complexmedia.ru/articles/corporate-knowledge-base",
@@ -162,6 +168,9 @@ export default function CorporateKnowledgeBaseArticle() {
       <PageWrapper title="Корпоративная база знаний: как собрать документы и подключить ИИ-поиск">
         <article className="mx-auto max-w-5xl space-y-12 rounded-3xl bg-primary-dark/95 p-4 md:space-y-16 md:p-8">
           <header className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7 shadow-lg md:p-10">
+            <p className="mb-4 text-sm text-text-muted">Обновлено <time dateTime={articlesUpdated}>20 декабря 2026</time></p>
+            <div className="mb-6"><ArticleCover image={cover} /></div>
+            <p className="mb-4"><Link className="font-semibold underline underline-offset-4" href={harnessTechCardPath}>Пример: как ИИ-агент отвечает со ссылкой на техкарту</Link></p>
             <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-[--color-accent-red]">
               Практическое руководство
             </p>

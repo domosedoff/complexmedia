@@ -10,6 +10,10 @@ import {
 import PageWrapper from "@/components/PageWrapper";
 import { CommercialSeoLinks } from "@/components/CommercialSeoLinks";
 import { createPageMetadata } from "@/seo";
+import { ArticleCover } from "@/components/ArticleCover";
+import { articleCovers, articlesUpdated } from "@/articleAssets";
+
+const cover = articleCovers["ai-implementation-business"];
 
 export const metadata = createPageMetadata({
   title: "Внедрение ИИ в бизнес: этапы, стоимость и пилот",
@@ -17,6 +21,7 @@ export const metadata = createPageMetadata({
     "Практическое руководство по внедрению ИИ в компанию: как выбрать первый процесс, оценить данные и стоимость, запустить пилот и измерить результат.",
   path: "/articles/ai-implementation-business",
   type: "article",
+  image: cover,
 });
 
 const stages = [
@@ -79,7 +84,8 @@ export default function AiImplementationBusinessArticle() {
         description:
           "Как выбрать первый процесс, подготовить данные, оценить стоимость и измерить результат внедрения ИИ.",
         datePublished: "2026-07-30",
-        dateModified: "2026-07-30",
+        dateModified: articlesUpdated,
+        image: [`https://complexmedia.ru${cover.src}`],
         inLanguage: "ru-RU",
         mainEntityOfPage:
           "https://complexmedia.ru/articles/ai-implementation-business",
@@ -138,6 +144,8 @@ export default function AiImplementationBusinessArticle() {
       <PageWrapper title="Внедрение ИИ в бизнес: этапы, стоимость и выбор первого процесса">
         <article className="mx-auto max-w-5xl space-y-12 rounded-3xl bg-primary-dark/95 p-4 md:space-y-16 md:p-8">
           <header className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7 shadow-lg md:p-10">
+            <p className="mb-4 text-sm text-text-muted">Обновлено <time dateTime={articlesUpdated}>20 декабря 2026</time></p>
+            <div className="mb-6"><ArticleCover image={cover} /></div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-[--color-accent-red]">
               Практическое руководство
             </p>

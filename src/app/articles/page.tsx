@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import PageWrapper from "@/components/PageWrapper";
 import { createPageMetadata } from "@/seo";
+import { harnessTechCardPath } from "@/articleAssets";
 
 export const metadata = createPageMetadata({
   title: "Статьи об ИИ для бизнеса и автоматизации",
@@ -11,6 +12,12 @@ export const metadata = createPageMetadata({
 });
 
 const articles = [
+  {
+    href: harnessTechCardPath,
+    label: "Разбор Harness",
+    title: "Как ИИ-агент отвечает по техкарте: пример Harness",
+    description: "Вопрос планировщика, норма из техкарты ТР-20, расчёт партии и граница между потребностью и остатком.",
+  },
   {
     href: "/articles/ai-implementation-business",
     label: "Внедрение ИИ",
