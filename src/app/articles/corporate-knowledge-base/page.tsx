@@ -398,7 +398,7 @@ export default function CorporateKnowledgeBaseArticle() {
               { href: "/services/ai-agents", label: "Подключить ИИ-агента" },
               { href: "/cases/metal-production", label: "Демонстрация решения" },
             ]}
-            ctaLabel="Обсудить базу знаний"
+            ctaLabel="Обсудить внедрение базы знаний"
           />
         </article>
       </PageWrapper>

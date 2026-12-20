@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PageWrapper from "@/components/PageWrapper";
 import { ArticleCover } from "@/components/ArticleCover";
+import { CommercialSeoLinks } from "@/components/CommercialSeoLinks";
 import { articleCovers, harnessTechCardPath } from "@/articleAssets";
 import { createPageMetadata } from "@/seo";
 
@@ -78,7 +79,15 @@ export default function HarnessTechCardArticle() {
               <li>Агент называет данные, которых не хватает, вместо того чтобы выдавать предположение за факт.</li>
             </ol>
           </section>
-          <p>См. также: <Link className="font-semibold text-text-light underline" href="/cases/trailer-manufacturing">автоматизация производства</Link> и <Link className="font-semibold text-text-light underline" href="/services/ai-platform">платформа ИИ-агентов Harness</Link>.</p>
+          <CommercialSeoLinks
+            title="Хотите проверить ИИ-агента на ваших техкартах?"
+            text="Возьмём один типовой вопрос и обезличенный документ. Покажем, как Harness находит нужную версию техкарты, ссылается на источник и отмечает, каких данных не хватает."
+            links={[
+              { href: "/cases/trailer-manufacturing", label: "Автоматизация производства" },
+              { href: "/services/ai-platform", label: "Платформа ИИ-агентов Harness" },
+            ]}
+            ctaLabel="Обсудить внедрение на производстве"
+          />
         </article>
       </PageWrapper>
     </>

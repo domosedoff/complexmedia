@@ -411,7 +411,7 @@ export default function AiAgentVsChatbotArticle() {
               href="/contact"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-[--color-accent-red] px-6 py-3 font-semibold text-white transition-colors hover:bg-[--color-accent-red-hover]"
             >
-              Подобрать ИИ-решение
+              Обсудить внедрение ИИ-агента
               <ArrowRight size={18} />
             </Link>
           </section>

@@ -407,7 +407,7 @@ export default function AiForSalesArticle() {
               { href: "/services/ai-bots", label: "ИИ-чат-бот для лидов" },
               { href: "/cases/equipment-sales", label: "Демонстрация решения" },
             ]}
-            ctaLabel="Обсудить пилот продаж"
+            ctaLabel="Обсудить автоматизацию продаж"
           />
         </article>
       </PageWrapper>

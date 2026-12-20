@@ -406,7 +406,7 @@ export default function AiImplementationBusinessArticle() {
                 label: "Заказать ИИ-агента",
               },
             ]}
-            ctaLabel="Обсудить первый пилот"
+            ctaLabel="Обсудить внедрение ИИ в компании"
           />
         </article>
       </PageWrapper>
