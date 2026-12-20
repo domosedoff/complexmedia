@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import ScreenshotZoom from "@/components/ScreenshotZoom";
 import {
   ArrowRight,
+  Maximize2,
   BookOpenCheck,
   CheckCircle2,
   ClipboardList,
@@ -10,19 +13,19 @@ import {
   UsersRound,
 } from "lucide-react";
 import { ServiceNavigation } from "@/components/ServiceNavigation";
+import { HarnessScreens } from "@/components/HarnessScreens";
 import {
   DemoRequestForm,
   FaqItem,
   PlatformDemo,
-  PlatformPreview,
   TrackedLink,
   platformTelegramHref,
 } from "@/components/AiPlatformInteractive";
 
 const title =
-  "ИИ Harness для бизнеса — корпоративная база знаний и цифровые сотрудники | Комплекс Медиа";
+  "Harness — платформа ИИ-агентов на корпоративной базе знаний | Комплекс Медиа";
 const description =
-  "ИИ Harness для бизнеса: корпоративная база знаний, цифровые сотрудники и автоматизация рабочих процессов с контролем источников, доступов и результатов.";
+  "Harness от Комплекс Медиа: настройте ИИ-агентов для продаж, поддержки и внутренних задач на утверждённых документах. Управляйте доступом и проверяйте результаты.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -162,7 +165,7 @@ const faqItems = [
 const serviceJsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "ИИ Harness для бизнеса",
+  name: "Harness: платформа ИИ-агентов на корпоративной базе знаний",
   serviceType: "Внедрение корпоративной платформы ИИ",
   description,
   url: "https://complexmedia.ru/services/ai-platform",
@@ -198,22 +201,16 @@ export default function AiPlatformPage() {
 
       <div className="min-h-screen bg-primary-dark text-text-light">
         <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,_rgba(174,30,30,0.22),_transparent_45%)]">
-          <div className="mx-auto grid max-w-7xl gap-10 px-5 py-16 md:px-8 md:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
+          <div className="mx-auto grid max-w-7xl gap-10 px-5 py-16 md:px-8 md:py-24 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-center">
             <div>
               <p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-[--color-accent-red]">
                 Корпоративная автоматизация ИИ
               </p>
-              <h1 className="max-w-4xl text-4xl font-bold leading-tight md:text-6xl">
-                ИИ Harness для бизнеса
+              <h1 className="max-w-4xl text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">
+                Harness: платформа ИИ-агентов на корпоративной базе знаний
               </h1>
-              <p className="mt-6 max-w-2xl text-2xl font-semibold leading-tight text-text-light md:text-3xl">
-                Создайте управляемую цифровую команду для бизнеса
-              </p>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-text-muted">
-                Единая среда, где корпоративные знания превращаются в работающие процессы: цифровые сотрудники отвечают по правилам компании, выполняют заданные сценарии и оставляют руководителю контроль.
-              </p>
-              <p className="mt-4 max-w-2xl leading-relaxed text-text-muted">
-                Цифровой сотрудник — это помощник, который выполняет рабочий сценарий по инструкциям вашей компании, а не универсальный чат без контекста.
+                В Harness от Комплекс Медиа одна база знаний помогает настроить ИИ-агентов для продаж, поддержки и внутренних задач. Подключите утверждённые регламенты, инструкции и каталоги, задайте роли и границы действий. Команда увидит, на чём основан ответ, и сможет проверить результат.
               </p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
                 <TrackedLink
@@ -246,11 +243,74 @@ export default function AiPlatformPage() {
                 </a>
               </div>
             </div>
-            <PlatformPreview />
+            <figure className="min-w-0 overflow-hidden rounded-2xl border border-white/15 bg-[#171b20] shadow-2xl shadow-black/40 sm:rounded-3xl">
+              <div className="flex items-center gap-3 border-b border-white/10 px-4 py-3.5 sm:px-5">
+                <span aria-hidden="true" className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/10">
+                  <ClipboardList size={18} className="text-white" />
+                </span>
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-text-muted">Интерфейс Harness</p>
+                  <p className="text-sm font-semibold text-text-light sm:text-base">Рабочая сводка компании</p>
+                </div>
+              </div>
+              <div className="p-2.5 sm:p-3">
+                <ScreenshotZoom
+                  src="/images/harness/overview-rk.webp"
+                  alt="Сводка Harness: агенты и разделы базы знаний, сделки CRM, заказы ERP, проекты и поручения ИИ"
+                  label="Рабочая сводка компании в Harness"
+                  className="group block overflow-hidden rounded-xl border border-white/10 bg-white/5"
+                >
+                  <span className="relative block aspect-[1678/922] w-full bg-[#eef3f8]">
+                    <Image src="/images/harness/overview-rk.webp" alt="Операционный обзор Harness с карточками CRM, ERP, проектов и поручений ИИ" fill priority unoptimized sizes="(min-width: 1280px) 632px, (min-width: 1024px) 54vw, 94vw" className="object-contain" />
+                  </span>
+                  <span aria-hidden="true" className="flex items-center justify-end gap-1.5 px-3 py-2 text-xs font-semibold text-text-light transition-colors group-hover:bg-white/10">
+                    <Maximize2 size={15} /> Увеличить
+                  </span>
+                </ScreenshotZoom>
+              </div>
+              <figcaption className="flex flex-wrap gap-x-3 gap-y-1 px-4 pb-4 text-xs text-text-muted sm:px-5">
+                <span className="font-medium text-text-light">CRM</span><span aria-hidden="true">·</span>
+                <span className="font-medium text-text-light">ERP</span><span aria-hidden="true">·</span>
+                <span className="font-medium text-text-light">Проекты</span><span aria-hidden="true">·</span>
+                <span className="font-medium text-text-light">Поручения ИИ</span>
+
+              </figcaption>
+            </figure>
           </div>
         </section>
 
         <main className="mx-auto max-w-7xl space-y-16 px-5 py-12 md:space-y-24 md:px-8 md:py-20">
+          <HarnessScreens />
+
+          <section aria-labelledby="harness-example">
+            <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-[--color-accent-red]">
+              Учебный сценарий
+            </p>
+            <h2 id="harness-example" className="text-3xl font-bold md:text-4xl">
+              Как агент отвечает по утверждённому регламенту
+            </h2>
+            <ol className="mt-6 grid gap-4 md:grid-cols-3">
+              <li className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-5">
+                <h3 className="mb-2 font-semibold">1. Источник</h3>
+                <p className="text-sm leading-relaxed text-text-muted">
+                  В учебной базе знаний хранится текущая версия регламента обработки обращений.
+                </p>
+              </li>
+              <li className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-5">
+                <h3 className="mb-2 font-semibold">2. Роль агента</h3>
+                <p className="text-sm leading-relaxed text-text-muted">
+                  Агент поддержки ищет ответ только в материалах, доступных его роли.
+                </p>
+              </li>
+              <li className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-5">
+                <h3 className="mb-2 font-semibold">3. Проверяемый результат</h3>
+                <p className="text-sm leading-relaxed text-text-muted">
+                  Сотрудник сверяет ответ с указанным источником. Если сведений не хватает, обращение передаётся человеку по правилам сценария.
+                </p>
+              </li>
+            </ol>
+          </section>
+
           <section aria-labelledby="how-it-works">
             <div className="mb-8 max-w-3xl">
               <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-[--color-accent-red]">

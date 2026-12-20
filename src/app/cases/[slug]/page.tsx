@@ -11,10 +11,12 @@ import {
 import PageWrapper from "@/components/PageWrapper";
 import CaseMockup from "@/components/CaseMockup";
 import { businessCases, getBusinessCase } from "@/businessCases";
+import IndustryCasePage from "@/components/IndustryCasePage";
+import { getIndustryCase, industryCases } from "@/industryCases";
 import { createPageMetadata } from "@/seo";
 
 export function generateStaticParams() {
-  return businessCases.map((item) => ({ slug: item.slug }));
+  return [...businessCases, ...industryCases].map((item) => ({ slug: item.slug }));
 }
 
 export async function generateMetadata({
@@ -22,12 +24,13 @@ export async function generateMetadata({
 }: {
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
-  const item = getBusinessCase((await params).slug);
+  const { slug } = await params;
+  const item = getIndustryCase(slug) ?? getBusinessCase(slug);
   if (!item) return {};
 
   return createPageMetadata({
     title: item.title,
-    description: item.summary,
+    description: "metaDescription" in item ? item.metaDescription : item.summary,
     path: `/cases/${item.slug}`,
     type: "article",
   });
@@ -38,7 +41,10 @@ export default async function CasePage({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-  const item = getBusinessCase((await params).slug);
+  const { slug } = await params;
+  const industry = getIndustryCase(slug);
+  if (industry) return <IndustryCasePage item={industry} />;
+  const item = getBusinessCase(slug);
   if (!item) notFound();
   const breadcrumbs = {
     "@context": "https://schema.org",
@@ -53,6 +59,12 @@ export default async function CasePage({
       {
         "@type": "ListItem",
         position: 2,
+        name: "Кейсы",
+        item: "https://complexmedia.ru/cases",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
         name: item.title,
         item: `https://complexmedia.ru/cases/${item.slug}`,
       },
@@ -203,7 +215,7 @@ export default async function CasePage({
             href="/contact"
             className="inline-flex items-center gap-2 rounded-lg bg-[--color-accent-red] px-6 py-3 font-semibold text-white transition-colors hover:bg-[--color-accent-red-hover]"
           >
-            Обсудить бизнес-задачу
+            Обсудить внедрение автоматизации
             <ArrowRight size={18} />
           </Link>
         </section>

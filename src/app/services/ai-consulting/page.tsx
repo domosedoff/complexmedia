@@ -227,7 +227,7 @@ export default function AiConsultingPage() {
               решения для продаж, производства, логистики и управления.
             </p>
             <Link
-              href="/#cases"
+              href="/cases"
               className="inline-flex items-center gap-2 font-semibold text-text-light transition-colors hover:text-[--color-accent-red]"
             >
               Перейти к решениям

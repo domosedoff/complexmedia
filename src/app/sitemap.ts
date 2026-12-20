@@ -1,5 +1,6 @@
 // src/app/sitemap.ts
 import { MetadataRoute } from "next";
+import { industryCases } from "@/industryCases";
 import { businessCases } from "@/businessCases";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -136,6 +137,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${baseUrl}/cases`,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    ...industryCases.map((item) => ({
+      url: `${baseUrl}/cases/${item.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     ...businessCases.map((item) => ({
       url: `${baseUrl}/cases/${item.slug}`,
       lastModified,

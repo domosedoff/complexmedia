@@ -159,6 +159,13 @@ export default function AiAgentsContent() {
             Подробное сравнение ИИ-агента и чат-бота
             <ArrowRight size={17} />
           </Link>
+          <p className="mt-4 leading-relaxed text-text-muted">
+            Когда агенту нужны регламенты компании и доступы по роли,{" "}
+            <Link href="/services/ai-platform" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">
+              посмотрите, как устроены ИИ-агенты в Harness
+            </Link>
+            .
+          </p>
         </div>
 
         {/* Сферы применения и Стек */}

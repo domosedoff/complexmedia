@@ -70,6 +70,11 @@ export function SolutionLandingPage({ solution }: { solution: SolutionPage }) {
               <p className="mt-5 leading-relaxed text-text-muted">
                 На нашей платформе база знаний — не архив файлов, а рабочий слой для команды и AI-агентов. Вы управляете материалами, версиями и доступами, а агенты используют эту основу при формировании ответов и выполнении задач.
               </p>
+              {solution.slug === "ai-implementation" && (
+                <Link href="/services/ai-platform" className="mt-5 inline-flex items-center gap-2 font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">
+                  Посмотреть платформу Harness для внедрения ИИ <ArrowRight size={17} aria-hidden="true" />
+                </Link>
+              )}
             </div>
             <div className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-8 md:p-10">
               <div className="space-y-5">

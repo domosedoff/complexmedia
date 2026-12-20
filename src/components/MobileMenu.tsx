@@ -55,7 +55,7 @@ const MobileMenu: React.FC<MobileMenuProps> = ({
     { href: "/services/ai-consulting", title: "ИИ-консалтинг", nested: true },
     { href: "/services/digital-asset", title: "База знаний", nested: true },
     { href: "/services/ai-platform", title: "Платформа ИИ-сотрудников", nested: true },
-    { href: "/#cases", title: "Кейсы" },
+    { href: "/cases", title: "Кейсы" },
     { href: "/articles", title: "Статьи" },
     { href: "/solutions", title: "Решения" },
     { href: "/about", title: "О нас" },

@@ -39,7 +39,7 @@ const Footer = () => {
               Услуги
             </Link>
             <Link
-              href="/#cases"
+              href="/cases"
               className="hover:text-text-light transition-colors"
             >
               Кейсы

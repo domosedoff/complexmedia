@@ -112,7 +112,7 @@ const Header = () => {
             </div>
           </details>
           <Link
-            href="/#cases"
+            href="/cases"
             className="text-[--color-text-muted] hover:text-[--color-text-light] transition-colors"
           >
             Кейсы
