@@ -6,7 +6,7 @@ import { createPageMetadata } from "@/seo";
 export const metadata = createPageMetadata({
   title: "Статьи об ИИ для бизнеса и автоматизации",
   description:
-    "Практические материалы Комплекс Медиа о внедрении ИИ, автоматизации продаж, корпоративных базах знаний, ИИ-агентах и чат-ботах.",
+    "Практические материалы о внедрении ИИ, базах знаний и автоматизации продаж, производства, записи в клиниках и салонах красоты.",
   path: "/articles",
 });
 
@@ -79,22 +79,24 @@ export default function ArticlesPage() {
                   {article.label}
                 </p>
                 <h2 className="mb-4 text-2xl font-bold leading-tight text-text-light">
-                  {article.title}
+                  <Link href={article.href} className="hover:text-[--color-accent-red]">{article.title}</Link>
                 </h2>
                 <p className="mb-6 flex-1 leading-relaxed text-text-muted">
                   {article.description}
                 </p>
-                <Link
-                  href={article.href}
-                  className="inline-flex items-center gap-2 font-semibold text-text-light transition-colors hover:text-[--color-accent-red]"
-                >
-                  Читать статью
-                  <ArrowRight size={18} />
-                </Link>
               </article>
             ))}
           </div>
 
+          <section className="space-y-3 leading-relaxed text-text-muted">
+            <h2 className="text-2xl font-bold text-text-light">Как это работает в разных отраслях</h2>
+            <ul className="space-y-2">
+              <li><Link href="/cases/trailer-manufacturing" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Производство: график, техкарты и контроль выпуска</Link></li>
+              <li><Link href="/cases/timber-trade" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Торговля: обработка заявки, складские остатки и резервы</Link></li>
+              <li><Link href="/cases/cosmetology-clinic" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Медицина: цифровой администратор косметологической клиники</Link></li>
+              <li><Link href="/cases/beauty-appointment-scheduling" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Бьюти: запись клиентов, расписание и CRM</Link></li>
+            </ul>
+          </section>
           <section className="rounded-2xl border border-[--color-accent-red]/30 bg-secondary-dark/70 p-7 text-center md:p-10">
             <h2 className="mb-4 text-2xl font-bold text-text-light">
               Нужен план внедрения для вашей компании?

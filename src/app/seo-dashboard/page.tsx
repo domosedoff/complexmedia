@@ -38,6 +38,11 @@ const reports = [
     href: "https://webmaster.yandex.ru/site/https:complexmedia.ru:443/efficiency/queries/?groupId=SELECTED_QUERIES",
   },
   {
+    name: "Цели Яндекс Метрики",
+    description: "Переходы к контактам, клики по каналам связи и отправки формы",
+    href: "https://metrika.yandex.ru/stat/conversion_rate?id=103776627&period=month",
+  },
+  {
     name: "Яндекс Метрика",
     description: "Источники и переходы на сайт",
     href: "https://metrika.yandex.ru/stat/sources?period=month&id=103776627",

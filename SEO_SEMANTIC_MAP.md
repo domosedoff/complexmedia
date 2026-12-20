@@ -109,3 +109,16 @@
 Контентный план 4/4 завершён. Следующие темы добавлять после накопления
 фактических запросов и показов в Search Console/Яндекс Вебмастере, чтобы не
 создавать страницы, конкурирующие с коммерческими услугами.
+
+## 20.12.2026: отрасли и внутренние ссылки
+
+| Группа | Основная страница | Поддерживающий материал |
+| --- | --- | --- |
+| Платформа ИИ-агентов; ИИ-агент на корпоративной базе знаний | `/services/ai-platform` | `/articles/corporate-knowledge-base`, `/articles/ai-agent-vs-chatbot` |
+| Планирование и контроль производства | `/cases/trailer-manufacturing` | `/articles/ai-implementation-business`, `/articles/corporate-knowledge-base` |
+| Автоматизация торговой компании; CRM и складской учёт | `/cases/timber-trade` | `/articles/ai-for-sales`, `/articles/ai-implementation-business` |
+| Медицина: запись в клинику, цифровой администратор | `/cases/cosmetology-clinic` | `/articles/ai-implementation-business`, `/articles/ai-agent-vs-chatbot` |
+| Бьюти: запись клиентов, расписание и CRM салона | `/cases/beauty-appointment-scheduling` | `/articles/ai-agent-vs-chatbot`, `/articles/ai-implementation-business` |
+
+Внутренние ссылки обычные, без UTM. Метки нужны внешним переходам из публикаций и роликов.
+Сравнивать полные 28 дней до релиза с полными 28 днями после, по запросу и посадочной странице.

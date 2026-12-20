@@ -39,12 +39,14 @@ export default function ContactPage() {
             </p>
             <a
               href="tel:+74951085316"
+              data-analytics-goal="contact_phone_click"
               className="text-xl font-semibold text-text-light hover:text-[--color-accent-red] transition-colors mb-4"
             >
               +7 (495) 108-53-16
             </a>
             <Link
               href={personalTelegramLink}
+              data-analytics-goal="contact_telegram_click"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 text-text-light hover:text-[--color-accent-red] font-semibold transition-colors text-lg mt-auto"

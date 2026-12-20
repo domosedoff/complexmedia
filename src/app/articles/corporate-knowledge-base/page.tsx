@@ -269,6 +269,10 @@ export default function CorporateKnowledgeBaseArticle() {
             </div>
           </section>
 
+          <p className="leading-relaxed text-text-muted">
+            <Link href="/services/ai-platform" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Платформа Harness для ИИ-агентов на корпоративной базе знаний</Link> связывает ответы с документами, на которые они опираются. В <Link href="/cases/trailer-manufacturing" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">примере завода прицепов</Link> агент сверяется с техкартой, а наличие комплектующих проверяют отдельно. Порядок внедрения, от подготовки источников до проверки на контрольных вопросах, описан на странице <Link href="/solutions/corporate-knowledge-base" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">решения для корпоративной базы знаний</Link>.
+          </p>
+
           <section id="security">
             <h2 className="mb-6 text-2xl font-bold text-text-light md:text-3xl">
               Как сохранить доступ и актуальность под контролем

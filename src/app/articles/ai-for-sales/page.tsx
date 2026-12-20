@@ -307,6 +307,10 @@ export default function AiForSalesArticle() {
             </div>
           </section>
 
+          <p className="leading-relaxed text-text-muted">
+            В <Link href="/cases/timber-trade" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">кейсе автоматизации торговли пиломатериалами</Link> карточка сделки в CRM и доступный объём в ERP отвечают на разные вопросы. Менеджер сверяет остаток за вычетом резервов, прежде чем предложить клиенту объём и цену. Если агенту нужно обновлять карточки, сначала определите <Link href="/solutions/crm-ai-agents" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">какие действия в CRM ему разрешены</Link>.
+          </p>
+
           <section id="metrics">
             <h2 className="mb-7 text-2xl font-bold text-text-light md:text-3xl">
               По каким KPI оценивать пилот

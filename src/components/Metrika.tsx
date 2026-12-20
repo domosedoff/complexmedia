@@ -18,6 +18,8 @@ declare global {
 export const Metrika = () => {
   const pathname = usePathname();
   const searchParams = useSearchParams();
+  const privatePage = pathname === "/seo-dashboard" ||
+    pathname.startsWith("/seo-dashboard/");
   const [consent, setConsent] = useState<Consent | null>();
 
   useEffect(() => {
@@ -27,15 +29,30 @@ export const Metrika = () => {
 
   useEffect(() => {
     const url = `${pathname}?${searchParams}`;
-    if (consent === "accepted" && typeof window.ym === "function") {
+    if (!privatePage && consent === "accepted" && typeof window.ym === "function") {
       window.ym(YM_COUNTER_ID, "hit", url);
     }
-  }, [consent, pathname, searchParams]);
+  }, [consent, pathname, privatePage, searchParams]);
+
+  useEffect(() => {
+    if (privatePage || consent !== "accepted" || process.env.NODE_ENV !== "production") return;
+    const track = (event: MouseEvent) => {
+      if (!(event.target instanceof Element)) return;
+      const goal = event.target.closest("a[data-analytics-goal]")?.getAttribute("data-analytics-goal");
+      if (goal === "case_contact_click" || goal === "contact_phone_click" || goal === "contact_telegram_click") {
+        window.ym?.(YM_COUNTER_ID, "reachGoal", goal);
+      }
+    };
+    document.addEventListener("click", track, true);
+    return () => document.removeEventListener("click", track, true);
+  }, [consent, privatePage]);
 
   const saveConsent = (value: Consent) => {
     localStorage.setItem(CONSENT_KEY, value);
     setConsent(value);
   };
+
+  if (privatePage) return null;
 
   return (
     <>

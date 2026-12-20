@@ -336,6 +336,10 @@ export default function AiAgentVsChatbotArticle() {
             </div>
           </section>
 
+          <p className="leading-relaxed text-text-muted">
+            В <Link href="/cases/beauty-appointment-scheduling" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">примере записи клиентов в Good Beauty</Link> расписание и карточки обращений уже полезны администратору без бота. Если нужно подключить диалог и действия с записью, сначала определите, что агенту разрешено в <Link href="/services/ai-platform" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Harness</Link>: например, показать свободные окна, но передать спорный перенос сотруднику.
+          </p>
+
           <section id="pilot">
             <div className="mb-6 flex items-center gap-3">
               <ShieldCheck className="text-[--color-accent-red]" />

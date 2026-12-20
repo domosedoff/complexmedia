@@ -107,13 +107,16 @@ export default function IndustryCasePage({
         <section aria-labelledby="case-contact" className="rounded-2xl border border-white/15 bg-secondary-dark/70 p-6 md:p-8">
           <h2 id="case-contact" className="text-2xl font-bold text-text-light">С чего начать автоматизацию в вашей компании?</h2>
           <p className="mt-2 max-w-2xl leading-relaxed text-text-muted">Расскажите, какой процесс хотите упростить. Вместе определим, что стоит автоматизировать в первую очередь.</p>
-          <Link href="/contact" className="mt-5 inline-flex rounded-lg border border-white/25 bg-white/10 px-5 py-3 font-semibold text-text-light transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+          <Link href="/contact" data-analytics-goal="case_contact_click" className="mt-5 inline-flex rounded-lg border border-white/25 bg-white/10 px-5 py-3 font-semibold text-text-light transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
             Обсудить внедрение автоматизации
           </Link>
         </section>
         <div className="flex flex-wrap gap-5 border-t border-white/10 pt-6">
           <Link href="/services/ai-platform" className="font-semibold text-text-light underline underline-offset-4">Платформа Harness</Link>
           <Link href={item.related.href} className="font-semibold text-text-light underline underline-offset-4">{item.related.title}</Link>
+          {item.slug === "timber-trade" && <Link href="/articles/ai-for-sales" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Руководство по автоматизации отдела продаж</Link>}
+          {item.slug === "trailer-manufacturing" && <Link href="/articles/corporate-knowledge-base" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Как подготовить техкарты и документы для ИИ-поиска</Link>}
+          {item.slug === "beauty-appointment-scheduling" && <Link href="/cases/cosmetology-clinic" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">Как цифровой администратор помогает клинике</Link>}
         </div>
       </div>
     </PageWrapper>

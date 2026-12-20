@@ -162,6 +162,7 @@ export default function AiImplementationBusinessArticle() {
                 ["#cost", "От чего зависит стоимость"],
                 ["#metrics", "Как измерять пилот"],
                 ["#mistakes", "Типовые ошибки"],
+                ["#industry-examples", "Примеры по отраслям"],
                 ["#faq", "Вопросы и ответы"],
               ].map(([href, title]) => (
                 <a
@@ -331,6 +332,13 @@ export default function AiImplementationBusinessArticle() {
                 </li>
               ))}
             </ul>
+          </section>
+
+          <section id="industry-examples" className="space-y-3 leading-relaxed text-text-muted">
+            <h2 className="text-2xl font-bold text-text-light">С какого процесса начать в вашей отрасли</h2>
+            <p>На производстве сначала приведите в порядок техкарты и учёт выпуска. В примере <Link href="/cases/trailer-manufacturing" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">автоматизации завода прицепов</Link> руководитель сверяет график и фактический выпуск, а ИИ подключается к работе с утверждёнными документами.</p>
+            <p>В торговле начните с пути от заявки до коммерческого предложения: <Link href="/cases/timber-trade" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">кейс продавца пиломатериалов</Link> показывает, как связать CRM с остатками и резервами в ERP.</p>
+            <p>В клинике и салоне красоты начните с административных задач: <Link href="/cases/beauty-appointment-scheduling" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">расписания, записи и переноса визитов</Link>. Отдельный <Link href="/cases/cosmetology-clinic" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">сценарий цифрового администратора клиники</Link> показывает, как обрабатывать обращения и передавать нестандартные вопросы человеку, не давая медицинских рекомендаций.</p>
           </section>
 
           <section id="faq">

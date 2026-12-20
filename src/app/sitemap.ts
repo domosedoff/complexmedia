@@ -8,6 +8,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-08-11");
   const seoLastModified = new Date("2026-09-22");
 
+  const articleLinksModified = new Date("2026-12-20");
+
   return [
     {
       url: baseUrl,
@@ -109,31 +111,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/articles`,
-      lastModified,
+      lastModified: articleLinksModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${baseUrl}/articles/ai-implementation-business`,
-      lastModified: seoLastModified,
+      lastModified: articleLinksModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${baseUrl}/articles/ai-for-sales`,
-      lastModified: seoLastModified,
+      lastModified: articleLinksModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${baseUrl}/articles/corporate-knowledge-base`,
-      lastModified: seoLastModified,
+      lastModified: articleLinksModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${baseUrl}/articles/ai-agent-vs-chatbot`,
-      lastModified,
+      lastModified: articleLinksModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },

@@ -213,12 +213,19 @@ export default async function CasePage({
           </p>
           <Link
             href="/contact"
+            data-analytics-goal="case_contact_click"
             className="inline-flex items-center gap-2 rounded-lg bg-[--color-accent-red] px-6 py-3 font-semibold text-white transition-colors hover:bg-[--color-accent-red-hover]"
           >
             Обсудить внедрение автоматизации
             <ArrowRight size={18} />
           </Link>
         </section>
+        {item.slug === "cosmetology-clinic" && (
+          <p className="leading-relaxed text-text-muted">
+            Если пока нужен только порядок в расписании и CRM, посмотрите
+             <Link href="/cases/beauty-appointment-scheduling" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">как устроена запись клиентов в Good Beauty</Link>.
+          </p>
+        )}
         </div>
       </PageWrapper>
     </>
