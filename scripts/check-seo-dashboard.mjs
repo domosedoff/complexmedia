@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { getSeoPeriod, latestPosition } from "../src/seoDashboard.ts";
+import { getSeoPeriod, getSeoQueryTarget, latestPosition, seoQueryGroups, trackedQueries } from "../src/seoDashboard.ts";
 
 assert.deepEqual(getSeoPeriod(undefined, undefined, "2026-07-30"), {
   start: "2026-07-01",
@@ -20,5 +20,13 @@ assert.deepEqual(
   ),
   { position: 14, day: 2, week: 6 },
 );
+
+assert.equal(trackedQueries.length, 50);
+assert.equal(new Set(trackedQueries).size, 50);
+assert.equal(new Set(seoQueryGroups.map(({ href }) => href)).size, 14);
+assert.equal(getSeoQueryTarget("ии на базе знаний компании")?.href, "/services/ai-platform");
+assert.equal(getSeoQueryTarget("корпоративная база знаний")?.href, "/solutions/corporate-knowledge-base");
+assert.equal(getSeoQueryTarget("автоматизация записи в клинику")?.href, "/cases/cosmetology-clinic");
+assert.equal(getSeoQueryTarget("crm для салона красоты")?.href, "/cases/beauty-appointment-scheduling");
 
 console.log("SEO dashboard checks passed");

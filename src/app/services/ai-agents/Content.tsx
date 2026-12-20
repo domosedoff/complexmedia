@@ -42,16 +42,10 @@ export default function AiAgentsContent() {
         {/* Введение */}
         <div className="bg-secondary-dark/70 backdrop-blur-sm p-8 rounded-2xl border border-white/10 shadow-lg">
           <p className="text-xl md:text-2xl text-text-light font-medium leading-relaxed mb-4">
-            Выйдите на новый уровень автоматизации с помощью{" "}
-            <span className="text-[--color-accent-red]">
-              автономных ИИ агентов
-            </span>
-            .
+            Разрабатываем ИИ-агентов для задач бизнеса: обработка заявок, поиск по документам, работа с CRM и подготовка черновиков. Сначала определяем, какие шаги можно доверить агенту, а какие должен подтвердить сотрудник.
           </p>
           <p className="text-xl md:text-2xl text-text-light font-medium leading-relaxed">
-            Мы проектируем системы, способные самостоятельно планировать,
-            выполнять и контролировать сложные задачи, освобождая ваши ресурсы
-            для стратегии.
+            Чтобы оценить разработку, достаточно одного рабочего сценария: какие данные поступают на вход, где брать проверенные ответы и что должно получиться на выходе.
           </p>
         </div>
 

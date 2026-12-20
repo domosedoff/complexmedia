@@ -17,7 +17,7 @@ import { createPageMetadata } from "@/seo";
 export const metadata = createPageMetadata({
   title: "ИИ-консалтинг для бизнеса",
   description:
-    "Проводим ИИ-консалтинг: анализируем процессы и данные, выбираем приоритетные сценарии, рассчитываем пилот и готовим план внедрения ИИ в компанию.",
+    "ИИ-консалтинг для бизнеса: аудит процессов и качества данных, выбор первого сценария, критерии успеха и план внедрения без автоматизации ради автоматизации.",
   path: "/services/ai-consulting",
 });
 
@@ -233,6 +233,10 @@ export default function AiConsultingPage() {
               Перейти к решениям
               <ArrowRight size={18} />
             </Link>
+          </section>
+          <section className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7">
+            <h2 className="text-2xl font-bold text-text-light">Что будет на выходе ИИ-консалтинга</h2>
+            <p className="mt-3 max-w-3xl leading-relaxed text-text-muted">Получите карту процессов с точками ручной работы, список доступных источников и план пилота на одной задаче. Отдельно отметим, где полезнее сначала исправить регламент или настроить обычную автоматизацию.</p>
           </section>
         </div>
       </PageWrapper>

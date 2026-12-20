@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import Image from "next/image";
 import ScreenshotZoom from "@/components/ScreenshotZoom";
@@ -23,9 +24,9 @@ import {
 } from "@/components/AiPlatformInteractive";
 
 const title =
-  "Harness — платформа ИИ-агентов на корпоративной базе знаний | Комплекс Медиа";
+  "Harness — ИИ на базе знаний компании | Комплекс Медиа";
 const description =
-  "Harness от Комплекс Медиа: настройте ИИ-агентов для продаж, поддержки и внутренних задач на утверждённых документах. Управляйте доступом и проверяйте результаты.";
+  "Harness — платформа ИИ-агентов для бизнеса. Отвечайте по корпоративным документам со ссылками на источники, управляйте доступом и проверяйте работу агентов.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -210,7 +211,7 @@ export default function AiPlatformPage() {
                 Harness: платформа ИИ-агентов на корпоративной базе знаний
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-text-muted">
-                В Harness от Комплекс Медиа одна база знаний помогает настроить ИИ-агентов для продаж, поддержки и внутренних задач. Подключите утверждённые регламенты, инструкции и каталоги, задайте роли и границы действий. Команда увидит, на чём основан ответ, и сможет проверить результат.
+                Harness помогает внедрить ИИ на базе знаний компании: агенты отвечают по утверждённым регламентам, инструкциям и каталогам. Задайте роли и границы действий для агентов продаж, поддержки и внутренних задач. Команда увидит источник ответа и сможет его проверить.
               </p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
                 <TrackedLink
@@ -334,6 +335,16 @@ export default function AiPlatformPage() {
                 </article>
               ))}
             </div>
+          </section>
+
+          <section aria-labelledby="knowledge-answer" className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7 md:p-10">
+            <h2 id="knowledge-answer" className="text-2xl font-bold md:text-3xl">Как ИИ отвечает по базе знаний компании</h2>
+            <p className="mt-4 max-w-3xl leading-relaxed text-text-muted">
+              В <Link href="/cases/trailer-manufacturing" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">демонстрационном примере завода прицепов</Link> агент прочитал техкарту ТР-20 и рассчитал потребность: на четыре прицепа нужно 12 осевых модулей. Он сослался на техкарту и отдельно указал, что складские остатки не подтверждены. Потребность по регламенту и доступность на складе — разные данные.
+            </p>
+            <p className="mt-4 max-w-3xl leading-relaxed text-text-muted">
+              Если инструкции и каталоги пока разрознены, начните с <Link href="/solutions/corporate-knowledge-base" className="font-semibold text-text-light underline underline-offset-4 hover:text-[--color-accent-red]">создания корпоративной базы знаний</Link>: определите действующие версии и права доступа, затем подключите первый сценарий.
+            </p>
           </section>
 
           <PlatformDemo />

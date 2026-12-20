@@ -10,6 +10,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const articleLinksModified = new Date("2026-12-20");
 
+  const landingModified = new Date("2026-12-20");
+  const updatedSolutions = new Set(["corporate-knowledge-base", "ai-implementation"]);
+
   return [
     {
       url: baseUrl,
@@ -37,31 +40,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/services/ai-bots`,
-      lastModified: seoLastModified,
+      lastModified: landingModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/services/voice-ai-consultant`,
-      lastModified: seoLastModified,
+      lastModified: landingModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/services/ai-agents`,
-      lastModified: seoLastModified,
+      lastModified: landingModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/services/ai-sales-automation`,
-      lastModified: seoLastModified,
+      lastModified: landingModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/services/executive-ai-assistant`,
-      lastModified: seoLastModified,
+      lastModified: landingModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -73,13 +76,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/services/digital-asset`,
-      lastModified: seoLastModified,
+      lastModified: landingModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/services/ai-platform`,
-      lastModified: seoLastModified,
+      lastModified: landingModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -99,7 +102,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "ai-support-agent",
     ].map((slug) => ({
       url: `${baseUrl}/solutions/${slug}`,
-      lastModified: seoLastModified,
+      lastModified: updatedSolutions.has(slug) ? landingModified : seoLastModified,
       changeFrequency: "monthly" as const,
       priority: 0.85,
     })),
@@ -146,12 +149,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...industryCases.map((item) => ({
       url: `${baseUrl}/cases/${item.slug}`,
+      lastModified: landingModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
     ...businessCases.map((item) => ({
       url: `${baseUrl}/cases/${item.slug}`,
-      lastModified,
+      lastModified: item.slug === "cosmetology-clinic" ? landingModified : lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

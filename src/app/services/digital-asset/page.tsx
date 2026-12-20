@@ -3,7 +3,7 @@ import DigitalAssetContent from "./Content"; // Импортируем наш н
 import { createPageMetadata } from "@/seo";
 
 export const metadata = createPageMetadata({
-  title: "Заказать корпоративную базу знаний для бизнеса",
+  title: "Создание корпоративной базы знаний на заказ",
   description:
     "Заказать корпоративную базу знаний для бизнеса: структурируем документы, управляем версиями и доступом, подключаем точный ИИ-поиск со ссылками на источники.",
   path: "/services/digital-asset",

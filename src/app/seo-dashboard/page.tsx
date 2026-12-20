@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import {
   ArrowUpRight,
   BarChart3,
@@ -9,6 +10,7 @@ import {
 import PageWrapper from "@/components/PageWrapper";
 import {
   getSeoDashboardData,
+  getSeoQueryTarget,
   getSeoPeriod,
   latestPosition,
   trackedQueries,
@@ -236,7 +238,7 @@ export default async function SeoDashboardPage({
             </h2>
             <p className="mt-2 text-sm text-text-muted">
               Показана последняя известная средняя позиция. Стрелка — изменение
-              за день или неделю: вверх означает улучшение.
+              за день или неделю: вверх означает улучшение. Под запросом указана целевая страница, а не URL, который поисковик уже выбрал.
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -254,11 +256,19 @@ export default async function SeoDashboardPage({
               </thead>
               <tbody className="divide-y divide-white/5">
                 {data.queries.map((result) => {
+                  const target = getSeoQueryTarget(result.query);
                   const google = latestPosition(result.google, period.end);
                   const yandex = latestPosition(result.yandex, period.end);
                   return (
                     <tr key={result.query} className="text-text-light">
-                      <td className="px-6 py-4 font-medium">{result.query}</td>
+                      <td className="px-6 py-4 font-medium">
+                        <span className="block">{result.query}</span>
+                        {target && (
+                          <Link href={target.href} className="mt-1 inline-block text-xs font-normal text-text-muted underline underline-offset-4 hover:text-text-light">
+                            {target.name} ↗
+                          </Link>
+                        )}
+                      </td>
                       <td className="px-4 py-4 text-center">
                         <Position value={google.position} />
                       </td>

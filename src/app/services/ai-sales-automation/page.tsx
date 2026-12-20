@@ -16,7 +16,7 @@ import { CommercialSeoLinks } from "@/components/CommercialSeoLinks";
 import { createPageMetadata } from "@/seo";
 
 export const metadata = createPageMetadata({
-  title: "Заказать автоматизацию отдела продаж с ИИ",
+  title: "Автоматизация отдела продаж с ИИ: заявки, CRM и КП",
   description:
     "Заказать автоматизацию отдела продаж с ИИ: квалификация лидов, подготовка КП, заполнение CRM, контроль следующих шагов и аналитика в едином процессе.",
   path: "/services/ai-sales-automation",
@@ -243,6 +243,11 @@ export default function AiSalesAutomationPage() {
                 <ArrowRight size={16} />
               </Link>
             </div>
+          </section>
+
+          <section className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7">
+            <h2 className="text-2xl font-bold text-text-light">Как выбрать первую задачу для ИИ в отделе продаж</h2>
+            <p className="mt-3 max-w-3xl leading-relaxed text-text-muted">Если обращения теряются на входе, начните с квалификации и передачи в CRM. Если менеджеры долго составляют КП, проверьте подготовку черновика по каталогу и условиям сделки. Для этих сценариев нужны разные метрики: время до контакта или время до готового предложения.</p>
           </section>
 
           <CommercialSeoLinks

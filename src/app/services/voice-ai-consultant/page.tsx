@@ -13,9 +13,9 @@ import { CommercialSeoLinks } from "@/components/CommercialSeoLinks";
 import { createPageMetadata } from "@/seo";
 
 export const metadata = createPageMetadata({
-  title: "Заказать голосового ИИ-консультанта для бизнеса",
+  title: "Голосовой ИИ-консультант и оператор для звонков",
   description:
-    "Разрабатываем голосовых ИИ-консультантов для бизнеса: отвечают на звонки, консультируют клиентов, квалифицируют обращения и передают результат сотрудникам.",
+    "Автоматизация звонков с ИИ: голосовой консультант отвечает по утверждённым материалам, структурирует обращения и передаёт сложные вопросы сотрудникам.",
   path: "/services/voice-ai-consultant",
 });
 
@@ -232,6 +232,11 @@ export default function VoiceAiConsultantPage() {
                 </article>
               ))}
             </div>
+          </section>
+
+          <section className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7">
+            <h2 className="text-2xl font-bold text-text-light">Какие звонки автоматизировать в первую очередь</h2>
+            <p className="mt-3 max-w-3xl leading-relaxed text-text-muted">Голосовой ИИ-оператор подходит для повторяемых звонков: уточнить тему обращения, ответить по утверждённой инструкции или собрать данные для администратора. Если случай не укладывается в правила, консультант передаёт контекст сотруднику, а не пытается закрыть разговор любой ценой.</p>
           </section>
 
           <CommercialSeoLinks

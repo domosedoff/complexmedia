@@ -28,7 +28,7 @@ export default function DigitalAssetContent() {
 
   return (
     <PageWrapper
-      title="Корпоративная база знаний"
+      title="Создание корпоративной базы знаний на заказ"
       showCta={true}
       personalTelegramLink={personalTelegramLink}
       ctaText="Заказать корпоративную базу знаний"
@@ -46,8 +46,7 @@ export default function DigitalAssetContent() {
             <span className="text-[--color-accent-red]">единую систему</span>.
           </p>
           <p className="text-xl md:text-2xl text-text-light font-medium leading-relaxed">
-            Это не просто архив — это инженерная база, готовая к подключению
-            Искусственного Интеллекта.
+            В проект входит разбор источников, настройка структуры, назначение владельцев, управление версиями и проверка поиска на вопросах сотрудников. Начать можно с документов одного отдела, не перенося всё сразу.
           </p>
         </div>
 

@@ -16,7 +16,7 @@ import { CommercialSeoLinks } from "@/components/CommercialSeoLinks";
 import { createPageMetadata } from "@/seo";
 
 export const metadata = createPageMetadata({
-  title: "Заказать личного ИИ-помощника руководителя",
+  title: "ИИ-ассистент руководителя: сводки, документы и поручения",
   description:
     "Заказать личного ИИ-помощника руководителя для работы с почтой, календарём, документами, CRM, совещаниями и корпоративной базой знаний.",
   path: "/services/executive-ai-assistant",
@@ -239,6 +239,11 @@ export default function ExecutiveAiAssistantPage() {
               Открыть решение
               <ArrowRight size={18} />
             </Link>
+          </section>
+
+          <section className="rounded-2xl border border-white/10 bg-secondary-dark/70 p-7">
+            <h2 className="text-2xl font-bold text-text-light">Что поручить ИИ-ассистенту руководителя</h2>
+            <p className="mt-3 max-w-3xl leading-relaxed text-text-muted">Начните с одной регулярной задачи: например, собрать перед совещанием просроченные поручения и указать источник каждого статуса. Личный ИИ-помощник готовит сводку; решение о переносе сроков или отправке поручения принимает руководитель.</p>
           </section>
 
           <CommercialSeoLinks
