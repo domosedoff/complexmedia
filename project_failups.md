@@ -156,3 +156,6 @@
   как совместимость для старого окружения; workflow переведён на `185.65.200.69`.
 - Как не повторять: перед deploy сверять `ExecStart` и process manager на целевом VPS;
   не запускать PM2-команды вслепую.
+
+## 2026-12-28 - Windows C: out of space during security preparation
+- npm install used D: cache; npm run build initially failed because default C: cache/logs had no space. Redirected TEMP/TMP/npm cache to the isolated D: directory and ran local Next build directly; passed. Original shared git metadata on C: could not accept new objects. Cloned the exact production master into an isolated D: checkout, copied only verified package and handoff files, pushed separate security branch, then released after approval. Do not delete unrelated user files to gain space.
