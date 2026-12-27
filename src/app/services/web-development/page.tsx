@@ -1,5 +1,6 @@
 import WebDevelopmentContent from "./Content";
 import { createPageMetadata } from "@/seo";
+import ServiceStructuredData from "@/components/ServiceStructuredData";
 
 export const metadata = createPageMetadata({
   title: "Разработка сайтов на Next.js под ключ",
@@ -9,5 +10,10 @@ export const metadata = createPageMetadata({
 });
 
 export default function WebDevelopmentPage() {
-  return <WebDevelopmentContent />;
+  return (
+    <>
+      <ServiceStructuredData name="Разработка сайтов на Next.js под ключ" path="/services/web-development" />
+      <WebDevelopmentContent />
+    </>
+  );
 }

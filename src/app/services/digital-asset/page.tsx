@@ -1,6 +1,7 @@
 // src/app/services/digital-asset/page.tsx
 import DigitalAssetContent from "./Content"; // Импортируем наш новый файл
 import { createPageMetadata } from "@/seo";
+import ServiceStructuredData from "@/components/ServiceStructuredData";
 
 export const metadata = createPageMetadata({
   title: "Создание корпоративной базы знаний на заказ",
@@ -10,5 +11,10 @@ export const metadata = createPageMetadata({
 });
 
 export default function DigitalAssetPage() {
-  return <DigitalAssetContent />;
+  return (
+    <>
+      <ServiceStructuredData name="Создание корпоративной базы знаний на заказ" path="/services/digital-asset" />
+      <DigitalAssetContent />
+    </>
+  );
 }

@@ -130,6 +130,28 @@ export default async function CasePage({
           <CaseMockup slug={item.slug} />
         </section>
 
+        {item.slug === "metal-production" && (
+          <section className="rounded-2xl border border-white/10 bg-secondary-dark/60 p-7">
+            <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-[--color-accent-red]">
+              Пример сценария
+            </p>
+            <h2 className="mb-4 text-2xl font-bold text-text-light">Как искать ГОСТ и регламент по позиции металлопроката</h2>
+            <p className="leading-relaxed text-text-muted">
+              Сотрудник выбирает карточку продукции и спрашивает, какой нормативный документ применяется к этой позиции.
+              ИИ-агент ищет только в доступных и утверждённых источниках, указывает документ и версию.
+              Если данных недостаточно или доступ ограничен, он сообщает об этом, а не придумывает ответ.
+              Это пример предполагаемого сценария работы, а не опубликованный результат измерений пилота.
+            </p>
+            <div className="mt-5 flex flex-wrap gap-5">
+              <Link href="/solutions/corporate-knowledge-base" className="font-semibold text-text-light hover:text-[--color-accent-red]">
+                Корпоративная база знаний →
+              </Link>
+              <Link href="/articles/harness-tech-card" className="font-semibold text-text-light hover:text-[--color-accent-red]">
+                Разбор Harness на примере техкарты →
+              </Link>
+            </div>
+          </section>
+        )}
         <section className="grid gap-8 lg:grid-cols-2">
           <div className="rounded-2xl border border-white/10 bg-secondary-dark/60 p-7">
             <div className="mb-5 flex items-center gap-3">

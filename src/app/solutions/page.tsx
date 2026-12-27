@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/seo";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import PageWrapper from "@/components/PageWrapper";
 import { solutionPages } from "@/solutionPages";
 
-export const metadata: Metadata = {
-  title: "Решения с корпоративной базой знаний и AI-агентами | Комплекс Медиа",
+export const metadata = createPageMetadata({
+  title: "Решения с корпоративной базой знаний и AI-агентами",
   description: "Коммерческие решения Комплекс Медиа: корпоративная база знаний, AI-агенты для продаж, поддержки, руководителя и голосовых обращений.",
-  alternates: { canonical: "/solutions" },
-};
+  path: "/solutions",
+});
 
 export default function SolutionsPage() {
   return (

@@ -8,6 +8,13 @@ flock -n 9 || {
   exit 1
 }
 
+# Do not begin an install/build if the production filesystem is already too full.
+free_mb="$(df -Pm . | awk 'NR==2{print $4}')"
+echo "Production free space: $free_mb MiB"
+if [[ ! "$free_mb" =~ ^[0-9]+$ || "$free_mb" -lt 1024 ]]; then
+  echo "Insufficient disk space for a safe build; deployment left untouched"
+  exit 1
+fi
 favicon_backup="$(mktemp)"
 if [[ -f public/favicon.ico ]]; then
   cp public/favicon.ico "$favicon_backup"

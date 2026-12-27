@@ -1,5 +1,6 @@
 import AiAgentsContent from "./Content";
 import { createPageMetadata } from "@/seo";
+import ServiceStructuredData from "@/components/ServiceStructuredData";
 
 export const metadata = createPageMetadata({
   title: "Разработка ИИ-агентов для бизнеса на заказ",
@@ -9,5 +10,10 @@ export const metadata = createPageMetadata({
 });
 
 export default function AiAgentsPage() {
-  return <AiAgentsContent />;
+  return (
+    <>
+      <ServiceStructuredData name="Разработка ИИ-агентов для бизнеса на заказ" path="/services/ai-agents" />
+      <AiAgentsContent />
+    </>
+  );
 }

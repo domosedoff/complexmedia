@@ -471,3 +471,11 @@ SEO-блок пока начат только для ИИ-чат-ботов; з�
   индексирования отправлен и принят.
 - Единственный нерешённый доменный вопрос — публичный `www.complexmedia.ru`
   всё ещё указывает на `45.67.32.233`.
+
+## 2026-12-28 — SEO/GEO audit (из Search Console)
+- GSC 25 Dec: 34 indexed, 13 excluded. Canonical alert is one intentional UTM duplicate of /services/ai-platform, HTTP 200 and canonical clean. 5 demo noindex, privacy-policy/ redirects to canonical, 2 font files are not landing pages, 3 obsolete unrelated 404 retained rather than false redirects.
+- /cases/metal-production live test Googlebot indexable, one breadcrumb valid; indexing request accepted 28 Dec 00:53 MSK. Title specific to metal stock KB and illustrative source-based workflow/linking added. Metrics remain pilot targets, not actual achieved results.
+- All 36 live sitemap URLs HTTP200, unique Title/Description, one H1 and self canonical, JSON-LD valid. Four missing Service schemas fixed, /solutions wrong inherited OG and doubled brand fixed. Existing 50-keyword map/14 commercial landings retained; GEO no fake results or keyword stuffing.
+- Google generative AI beta (28 Nov–25 Dec): 3 impressions, 1 click, main page; 3 months 9 impressions/2 clicks. All search 26 Sep–25 Dec: 324 impressions, 13 clicks, CTR 4%, avg position 49. Sample very low.
+- Sitemap GSC last read 17 Dec (31 URLs), currently live 36; resubmit once after deployment. www still separate masterhost zone points 45.67.32.233; no DNS changed.
+- Before production build deploy lock and disk minimum checked; direct SSH from Windows timed out, GitHub Actions deploy remains established route. Preserve original favicon and rollback path.
