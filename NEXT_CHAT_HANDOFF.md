@@ -479,3 +479,8 @@ SEO-блок пока начат только для ИИ-чат-ботов; з�
 - Google generative AI beta (28 Nov–25 Dec): 3 impressions, 1 click, main page; 3 months 9 impressions/2 clicks. All search 26 Sep–25 Dec: 324 impressions, 13 clicks, CTR 4%, avg position 49. Sample very low.
 - Sitemap GSC last read 17 Dec (31 URLs), currently live 36; resubmit once after deployment. www still separate masterhost zone points 45.67.32.233; no DNS changed.
 - Before production build deploy lock and disk minimum checked; direct SSH from Windows timed out, GitHub Actions deploy remains established route. Preserve original favicon and rollback path.
+
+## 2026-12-28 - SEO/GEO production verified, 01:11 MSK
+- Production commit 7826675a1462a3627355b28a124d4beb5bae84e6. User explicitly approved deploy. GitHub Actions run 52178357145 failed at SSH keyscan before deploy; authorized SSH jump via existing KB host restored access, verified pinned host key, deployed the exact same release script under lock. Previous build archived (51 MiB), disk preflight 1969 MiB. Systemd active; build 47 pages, local readiness 200.
+- Public verified 36/36 200, unique titles/descriptions, one H1, self canonical and OG URLs; 16 Service, 5 Article, 13 FAQPage, 13 BreadcrumbList, 36 Organization/WebSite. Metal case scenario and linking live. Dashboard 401 and noindex. UTM canonical correct. GSC sitemap accepted at 01:01 MSK; next read-only check 11 Jan. www remains separate DNS zone, not modified.
+- npm production dependency audit reported 21 findings, including 2 critical (next direct and cross-spawn transitive); no package changes authorized in this SEO release. Separate compatibility/security review recommended.

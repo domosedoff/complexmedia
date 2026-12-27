@@ -156,3 +156,6 @@
   как совместимость для старого окружения; workflow переведён на `185.65.200.69`.
 - Как не повторять: перед deploy сверять `ExecStart` и process manager на целевом VPS;
   не запускать PM2-команды вслепую.
+
+## 2026-12-28 - production CI SSH keyscan failed
+- GitHub Actions 52178357145 failed before deploy. Direct Windows SSH timed out but the authorized existing jump route and verified pinned host key worked. Never disable host verification or expose keys; check exact HEAD, disk, active service and deploy-lock. Manually deploy the same proven release script only when explicitly authorized.
